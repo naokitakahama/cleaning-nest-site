@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="受付係のインコ でんぼ">
+  <!-- 背景 -->
+  <circle cx="60" cy="60" r="60" fill="#e9f6ff"/>
+  <!-- しっぽ -->
+  <path d="M70 92 L86 118 L74 118 L62 96 Z" fill="#2f7fd1" stroke="#26313d" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- 体（みどり） -->
+  <ellipse cx="60" cy="86" rx="30" ry="27" fill="#6cc24a" stroke="#26313d" stroke-width="3"/>
+  <!-- 羽 -->
+  <path d="M74 70 C92 76 94 98 80 108 C74 100 70 86 74 70 Z" fill="#4fa83a" stroke="#26313d" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M78 80 q6 3 8 9 M77 89 q5 3 6 8" fill="none" stroke="#26313d" stroke-width="2" stroke-linecap="round"/>
+  <!-- 頭（きいろ） -->
+  <circle cx="58" cy="48" r="30" fill="#ffe46b" stroke="#26313d" stroke-width="3"/>
+  <!-- 頭のうしろのしま模様 -->
+  <path d="M78 30 q6 4 8 10 M82 40 q5 4 6 10 M74 24 q6 3 9 8" fill="none" stroke="#26313d" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- ほっぺの青い点 -->
+  <circle cx="34" cy="64" r="3.6" fill="#2f7fd1"/>
+  <circle cx="44" cy="70" r="3.2" fill="#2f7fd1"/>
+  <!-- ほっぺの赤み -->
+  <ellipse cx="62" cy="58" rx="7" ry="4.5" fill="#ff9fa0" opacity=".7"/>
+  <!-- 目 -->
+  <circle cx="54" cy="42" r="6.5" fill="#26313d"/>
+  <circle cx="56.5" cy="39.5" r="2.2" fill="#fff"/>
+  <!-- ろう膜（くちばしの上の青） -->
+  <path d="M30 48 q6 -5 12 0 q-6 3 -12 0 Z" fill="#5b9be6" stroke="#26313d" stroke-width="2" stroke-linejoin="round"/>
+  <!-- くちばし -->
+  <path d="M30 49 q6 3 12 0 q-1 10 -7 13 q-6 -4 -5 -13 Z" fill="#f2c94c" stroke="#26313d" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- 足 -->
+  <path d="M50 111 v6 M56 111 v6 M66 111 v6 M72 111 v6" stroke="#e58a8a" stroke-width="3" stroke-linecap="round"/>
+</svg>

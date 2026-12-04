@@ -52,16 +52,15 @@
   .row { display: flex; align-items: flex-end; gap: 8px; animation: pop .35s ease-out both; }
   .row.out { justify-content: flex-end; }
   .avatar {
-    flex: 0 0 40px; width: 40px; height: 40px; border-radius: 50%;
-    background: #2b3a55; color: #fff; display: grid; place-items: center;
-    font-size: 12px; font-weight: 700; letter-spacing: .02em;
-    box-shadow: 0 1px 2px rgba(0,0,0,.15);
+    flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; overflow: hidden;
+    background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.15);
   }
+  .avatar img { width: 44px; height: 44px; display: block; }
   .bubble {
     position: relative; max-width: 78%;
     padding: 10px 14px; border-radius: 18px;
     background: var(--bubble-in); box-shadow: 0 1px 1px rgba(0,0,0,.08);
-    word-break: break-word;
+    word-break: break-word; white-space: pre-line;
   }
   .row.in .bubble { border-top-left-radius: 4px; }
   .row.out .bubble { background: var(--bubble-out); border-top-right-radius: 4px; }
@@ -114,7 +113,7 @@
     border: 1px solid #c5ccd4; border-radius: 10px; background: #fff; color: var(--text); font-family: inherit;
   }
   .done { text-align: center; padding: 28px 16px; }
-  .done .mark { width: 64px; height: 64px; margin: 0 auto; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font-size: 34px; font-weight: 900; }
+  .done .mark { width: 96px; height: 96px; margin: 0 auto; display: block; }
   .done #doneTitle { font-size: 22px; font-weight: 700; margin: 14px 0 0; }
   .donemsg { font-size: 15px; text-align: left; margin-top: 12px; }
   .donemsg .rid { text-align: center; font-size: 15px; }
@@ -312,7 +311,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     </section>
 
     <section class="panel done" id="donePanel" hidden>
-      <div class="mark" aria-hidden="true">✓</div>
+      <img class="mark" src="denbo.svg" alt="" width="96" height="96">
       <p id="doneTitle">ご予約を受け付けました</p>
       <div id="doneMsg" class="donemsg"></div>
     </section>
@@ -376,7 +375,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   })();
 
   var MSG = {
-    first: refFromUrl ? 'ご紹介ありがとうございます。クリーニングネストです。エアコンクリーニングのご予約でよろしいですか？' : 'ご覧いただきありがとうございます。クリーニングネストです。エアコンクリーニングのご予約でよろしいですか？',
+    first: (refFromUrl ? 'ご紹介ありがとうございます。' : 'ご覧いただきありがとうございます。') + 'クリーニングネストの受付係、インコのでんぼちゃんです。\n\nエアコンクリーニングのご予約でよろしいですか？',
     yes: 'ありがとうございます。お手数ですが、ご予約フォームへのご入力をお願いいたします。',
     no: 'ごゆっくりご覧ください。気になることは、LINEやお電話でもお気軽にどうぞ。'
   };
@@ -393,7 +392,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   function addRow(side, html) {
     var row = document.createElement('div');
     row.className = 'row ' + side;
-    row.innerHTML = (side === 'in' ? '<div class="avatar" aria-hidden="true">ネスト</div>' : '') + '<div class="bubble">' + html + '</div>';
+    row.innerHTML = (side === 'in' ? '<div class="avatar" aria-hidden="true"><img src="denbo.svg" alt=""></div>' : '') + '<div class="bubble">' + html + '</div>';
     chat.appendChild(row);
     row.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
     return row;
